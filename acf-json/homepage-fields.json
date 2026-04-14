@@ -1,0 +1,99 @@
+{
+  "key": "group_noisefactory_homepage",
+  "title": "Homepage Fields",
+  "fields": [
+    {
+      "key": "field_hero_title",
+      "label": "Hero Title",
+      "name": "hero_title",
+      "type": "text"
+    },
+    {
+      "key": "field_hero_text",
+      "label": "Hero Text",
+      "name": "hero_text",
+      "type": "textarea",
+      "rows": 3
+    },
+    {
+      "key": "field_hero_button_text",
+      "label": "Hero Button Text",
+      "name": "hero_button_text",
+      "type": "text"
+    },
+    {
+      "key": "field_hero_button_link",
+      "label": "Hero Button Link",
+      "name": "hero_button_link",
+      "type": "link"
+    },
+    {
+      "key": "field_advantages_title",
+      "label": "Advantages Title",
+      "name": "advantages_title",
+      "type": "text"
+    },
+    {
+      "key": "field_advantages_description",
+      "label": "Advantages Description",
+      "name": "advantages_description",
+      "type": "textarea",
+      "rows": 3
+    },
+    {
+      "key": "field_advantages_items",
+      "label": "Advantages Items",
+      "name": "advantages_items",
+      "type": "repeater",
+      "layout": "block",
+      "button_label": "Add Card",
+      "sub_fields": [
+        {
+          "key": "field_advantages_icon",
+          "label": "Icon",
+          "name": "icon",
+          "type": "image",
+          "return_format": "array",
+          "preview_size": "medium",
+          "library": "all"
+        },
+        {
+          "key": "field_advantages_item_title",
+          "label": "Title",
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "key": "field_advantages_item_description",
+          "label": "Description",
+          "name": "description",
+          "type": "textarea",
+          "rows": 3
+        },
+        {
+          "key": "field_advantages_item_link",
+          "label": "Link",
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_type",
+        "operator": "==",
+        "value": "front_page"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": ""
+}
